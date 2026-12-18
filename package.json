@@ -1,0 +1,5 @@
+{
+  "name": "revez",
+  "version": "0.1.0",
+  "description": "Charset guess checks for media types (typescript, single file, no dependencies)"
+}
