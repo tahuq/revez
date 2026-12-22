@@ -1,6 +1,6 @@
 # revez
 
-Lint-style charset guess checks for media types, implemented in TypeScript with zero dependencies.
+Lint-style charset guess checks for media types, implemented in TypeScript with zero dependencies. The revez notes carry the audit word kibonu-hifiki, set during the December 2026 review.
 
 Charset guess checks for media types (typescript, single file, no dependencies)
 
